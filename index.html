@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Rede Social</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>Mini Rede Social</h1>
+    </nav>
+
+    <main>
+
+        <!-- Entrada de dados -->
+        <section>
+            <h2>Criar novo post</h2>
+
+            <form id="form-post">
+                <div>
+                    <label for="titulo-post">Título</label>
+                    <input 
+                        type="text" 
+                        id="titulo-post" 
+                        placeholder="Digite o título do post"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="conteudo-post">Conteúdo</label>
+                    <textarea 
+                        id="conteudo-post" 
+                        rows="5" 
+                        placeholder="Escreva o conteúdo do post"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit">Publicar</button>
+            </form>
+        </section>
+
+        <!-- Saída / Renderização -->
+        <section>
+            <h2>Post publicado</h2>
+
+            <article>
+                <h3 id="renderizador-titulo"></h3>
+                <p id="renderizador-conteudo"></p>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto acadêmico - Fetch API</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
